@@ -12,5 +12,11 @@ app.use(express.json());
 app.use('/api/auth', authRoutes);
 app.use('/api/rooms', roomRoutes);
 app.use('/api/ai', aiRoutes);
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    message: 'Code Editor API is running'
+  });
+});
 
 module.exports = app;
